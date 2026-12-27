@@ -13,6 +13,22 @@
         "url": "https://github.com/cursor/plugins.git",
         "path": "cursor-team-kit"
       }
+    },
+    {
+      "name": "interfaces",
+      "description": "Jakub Krehel: Typografie, Farben, Layout, Barrierefreiheit, Motion und UX-Texte",
+      "source": {
+        "source": "github",
+        "repo": "jakubkrehel/skills"
+      }
+    },
+    {
+      "name": "mattpocock-skills",
+      "description": "Matt Pocock: u. a. grill-me und improve-codebase-architecture",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
     }
   ]
 }
