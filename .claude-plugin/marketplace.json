@@ -6,12 +6,12 @@
   },
   "plugins": [
     {
-      "name": "deslop",
-      "description": "Remove AI-generated code slop and clean up code style",
+      "name": "cursor-team-kit",
+      "description": "Cursors Team-Skills, u. a. deslop, CI-Fixes und Code-Review",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/cursor/plugins.git",
-        "path": "cursor-team-kit/skills/deslop"
+        "path": "cursor-team-kit"
       }
     }
   ]
