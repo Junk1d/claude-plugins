@@ -1,6 +1,6 @@
 {
   "name": "marten-plugins",
-  "description": "Skills aus Repos, die nicht für Claude gelistet sind",
+  "description": "Alle Claude-Plugins, die ich nutze – als Verweise auf die Original-Repos",
   "owner": {
     "name": "Marten"
   },
@@ -28,6 +28,40 @@
       "source": {
         "source": "github",
         "repo": "mattpocock/skills"
+      }
+    },
+    {
+      "name": "pstack",
+      "description": "Lauren Tan (Cursor): pstack, u. a. create-verification-skill",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "harness/pstack/claude-code"
+      }
+    },
+    {
+      "name": "oxlint-config",
+      "description": "Cloudflare: Projekte auf @cloudflare/oxlint-config umstellen",
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/oxlint-config"
+      }
+    },
+    {
+      "name": "impeccable",
+      "description": "Paul Bakaus: Frontend-Design mit Audit-, Polish- und Critique-Befehlen",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "emil",
+      "description": "Emil Kowalski: Animation, Motion, Gesten und UI-Feinschliff",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills"
       }
     }
   ]
